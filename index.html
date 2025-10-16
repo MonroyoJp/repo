@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fullscreen Slide Layout (Optimized)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <!-- Flash overlay -->
+  <div class="camera-flash"></div>
+
+  <!-- Navigation panels -->
+  <div class="navigation left">
+    <div class="phone-camera"></div>
+    <div class="icons-left">
+      <div class="sun-icon"><img loading="lazy" src="img/sun.png" alt="sun icon"></div>
+      <div class="more-icon"><img loading="lazy" src="img/caret.png" alt="more-icon"></div>
+      <div class="bot-icon">
+        <div class="color-icon"><img loading="lazy" src="img/circle-color.png" alt="color-icon"></div>
+        <div class="no-flash-icon"><img loading="lazy" src="img/ios-flash-6.svg" alt="no-flash icon"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="img-ratio-wrapper">
+    <div class="three-ratio img-ratio">3</div>
+    <div class="two-ratio img-ratio">2</div>
+    <div class="one-ratio active-ratio img-ratio">1x</div>
+    <div class="zero-five-ratio img-ratio">0.5</div>
+  </div>
+
+  <div class="navigation right">
+    <div class="first-row">
+      <div class="plus-minus"><img loading="lazy" src="img/plus-minus.png" alt="plus-minus"></div>
+      <div class="ratio"><p>4:3</p></div>
+      <div class="layer"><img loading="lazy" src="img/layer.png" alt="layer"></div>
+      <div class="no-sun"><img loading="lazy" src="img/sun-right.png" alt="sun-right"></div>
+      <div class="color-right"><img loading="lazy" src="img/color-right.png" alt="color-right"></div>
+      <div class="no-flash-right"><img loading="lazy" src="img/ios-flash-6.svg" alt="no-flash-right"></div>
+    </div>
+    <div class="sec-row">
+      <div class="rotate"><img loading="lazy" src="img/rotate.png" alt="rotate icon"></div>
+      <div class="shutter-btn"><img loading="lazy" src="img/Shutter.png" alt="shutter-btn"></div>
+      <div class="captured-image-preview"><img loading="lazy" src="img/preview-1.png" alt="captured-image-preview"></div>
+    </div>
+    <div class="third-row"><div class="screen-navigator-panel"></div></div>
+  </div>
+
+  <!-- SLIDE WRAPPER -->
+  <div class="slides"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
